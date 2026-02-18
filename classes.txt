@@ -1,0 +1,7 @@
+plastic 
+paper 
+alum 
+cardboard 
+glass 
+wood 
+waste
